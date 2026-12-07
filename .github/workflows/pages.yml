@@ -1,0 +1,35 @@
+# Deploys dist/ to GitHub Pages. Pages is intentionally NOT enabled during the internal phase:
+# GitHub Pages sites are public even from a private repo. After partner sign-off:
+#   1. Settings → Pages → Source: GitHub Actions
+#   2. Remove the noindex meta (src/template.html, root page in scripts/build.mjs) and the robots.txt Disallow
+#   3. Uncomment the push trigger below
+name: Pages
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

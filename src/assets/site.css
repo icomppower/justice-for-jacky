@@ -1,0 +1,99 @@
+/* VOICE: grave, plain, factual; mourning without melodrama.
+   IDEA: the hand-lettered placard held at the vigil — blue marker on white card.
+   COLOUR and TYPE: white ground, ink black, marker blue; Permanent Marker for the placard only. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#111315);--ink:light-dark(#151515,#ececea);--mute:light-dark(#55554f,#a9a9a5);--line:light-dark(#dedcd6,#2c2f33);--blue:light-dark(#2348c8,#8fa8ff);--card:light-dark(#ffffff,#1a1d20);--warn-bg:light-dark(#fff4d6,#2b2414);--warn-ink:light-dark(#4a3700,#f3dea0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--text-font,Archivo,system-ui,sans-serif);overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.band.alt{background:var(--card)}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:0 0 16px}
+h3{font-size:17px;margin:0 0 4px}
+p{max-width:68ch;margin:0 0 12px}
+a{color:var(--blue);text-underline-offset:2px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:3px}
+.small{font-size:14px;color:var(--mute);margin-top:12px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;z-index:20}
+.skip:focus{left:8px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* header + language switcher */
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 12px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:17px}
+.lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
+.lang a+a{border-inline-start:1px solid var(--line)}
+.lang a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.lang a:focus-visible{outline-offset:-4px}
+
+/* review notice */
+.review{background:var(--warn-bg);color:var(--warn-ink);padding:12px max(5vw,16px);font-size:15px;border-bottom:1px solid var(--line)}
+.review p{margin:0}.review a{color:inherit;font-weight:700}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 14px}
+.hero .sub{font-size:18px;color:var(--mute)}
+.art{position:relative;aspect-ratio:1/1;max-height:440px;width:100%}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.marker{font-family:"Permanent Marker",cursive}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-height:300px;order:2}}
+
+/* internal notice + section nav */
+.notice{background:var(--ink);color:var(--bg);padding:14px max(5vw,16px);font-size:15px}
+.notice p{margin:0;max-width:none}.notice b{font-weight:800}
+nav.sections{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);white-space:nowrap;overflow-x:auto;background:var(--bg)}
+nav.sections a{flex:none;text-decoration:none;color:var(--ink);padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:14px}
+nav.sections a:hover,nav.sections a:focus-visible{border-color:var(--blue);color:var(--blue)}
+@media(min-width:900px){nav.sections{position:sticky;top:0;z-index:5}}
+
+/* citations */
+.cite{font-size:.72em;line-height:0;margin-inline-start:2px;white-space:nowrap}
+.cite a{text-decoration:none;padding:0 1px}
+.cite a:hover{text-decoration:underline}
+
+/* who + rallies columns */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:8px}
+.cols>div{border-top:2px solid var(--ink);padding-top:12px}
+.cols p{margin:0}
+@media(max-width:720px){.cols{grid-template-columns:minmax(0,1fr)}}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-inline-start:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px;max-width:72ch}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--ink)}
+.tl li.key::before{background:var(--blue);border-color:var(--blue)}
+.tl .when{display:block;font-weight:800}
+
+/* case table */
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{text-align:start;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:14px;color:var(--mute);font-weight:600}
+tbody th{font-weight:700}
+@media(max-width:600px){
+  table{font-size:15px}.stack thead{display:none}
+  .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack th,.stack td{display:block;border:0;padding:3px 0}
+  .stack [data-l]::before{content:attr(data-l);display:block;color:var(--mute);font-size:13px;font-weight:600}
+}
+
+/* help */
+.help{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.help>div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.help p:last-child{margin-bottom:0}
+@media(max-width:720px){.help{grid-template-columns:minmax(0,1fr)}}
+
+/* language access pitch */
+.pitch{border:2px solid var(--blue);border-radius:12px;padding:clamp(18px,3vw,32px)}
+.pitch h3{margin:18px 0 6px;font-size:18px}
+.pitch ul{margin:0;padding-inline-start:20px}.pitch li{margin-bottom:6px;max-width:68ch}
+.tag{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:8px}
+
+/* sources + footer */
+.src{columns:2 280px;column-gap:28px;padding-inline-start:22px;font-size:15px;margin:0}
+.src li{margin-bottom:8px;break-inside:avoid}
+.src li:target{background:var(--warn-bg);color:var(--warn-ink);border-radius:4px}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer p{margin:0}
+:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}

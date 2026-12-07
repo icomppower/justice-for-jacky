@@ -1,0 +1,9 @@
+{
+  "source": "en",
+  "locales": [
+    { "code": "en", "htmlLang": "en", "label": "EN", "font": null, "needsReview": false },
+    { "code": "zh-hant", "htmlLang": "zh-Hant", "label": "繁中", "font": "Noto Sans TC", "needsReview": true },
+    { "code": "ja", "htmlLang": "ja", "label": "日本語", "font": "Noto Sans JP", "needsReview": true },
+    { "code": "ko", "htmlLang": "ko", "label": "한국어", "font": "Noto Sans KR", "needsReview": true }
+  ]
+}

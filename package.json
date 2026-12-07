@@ -1,0 +1,9 @@
+{
+  "name": "justice-for-jacky",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && npx serve dist"
+  }
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="{{@htmlLang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>{{meta.title}}</title>
+<meta name="description" content="{{meta.description}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{{{fontLinks}}}
+<link rel="stylesheet" href="../assets/site.css">
+<style>:root{--text-font:{{{fontStack}}}}</style>
+</head>
+<body>
+<a class="skip" href="#main">{{nav.label}} ↓</a>
+<header class="top">
+  <span class="brand">{{header.brand}}</span>
+  <nav class="lang" aria-label="{{header.switcher}}">{{{switcher}}}</nav>
+</header>
+{{{reviewBand}}}
+<main id="main">
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>{{hero.h1}}</h1>
+    <p class="sub">{{hero.sub}}{{{cite 1 2}}}</p>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 400" focusable="false">
+      <g transform="rotate(-6 170 170)">
+        <rect x="150" y="250" width="14" height="150" fill="#b48a5a"/>
+        <rect x="40" y="70" width="250" height="190" rx="4" fill="#fff" stroke="#cfcac0"/>
+        <rect x="40" y="252" width="250" height="8" fill="#e8e4dc"/>
+        <g class="marker" text-anchor="middle" font-size="44" fill="#2348c8">
+          <text x="165" y="135">JUSTICE</text><text x="165" y="190">4</text><text x="165" y="240">JACKY</text>
+        </g>
+        <path d="M70 250 Q165 262 260 248" stroke="#2348c8" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(305 300)">
+        <path d="M0 0 C-6 40 -4 70 -10 100" stroke="#4d7a45" stroke-width="5" fill="none"/>
+        <path d="M-4 50 C-30 40 -40 55 -38 62 C-24 64 -12 58 -4 50Z" fill="#5d8c52"/>
+        {{{flower}}}
+        <circle r="13" fill="#d9a521"/>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<div class="notice"><div class="wrap"><p><b>{{notice.label}}</b> {{notice.text}}</p></div></div>
+
+<nav class="sections" aria-label="{{nav.label}}">
+  <a href="#who">{{nav.who}}</a>
+  <a href="#timeline">{{nav.timeline}}</a>
+  <a href="#case">{{nav.case}}</a>
+  <a href="#rallies">{{nav.rallies}}</a>
+  <a href="#help">{{nav.help}}</a>
+  <a href="#language">{{nav.language}}</a>
+  <a href="#sources">{{nav.sources}}</a>
+</nav>
+
+<section class="band" id="who"><div class="wrap">
+  <h2>{{who.h2}}</h2>
+  <p>{{who.p}}{{{cite 7 5}}}</p>
+  <div class="cols">
+    <div><h3>{{who.donationH}}</h3><p>{{who.donationP}}{{{cite 6}}}</p></div>
+    <div><h3>{{who.familyH}}</h3><p>{{who.familyP}}{{{cite 5}}}</p></div>
+    <div><h3>{{who.langH}}</h3><p>{{who.langP}}{{{cite 6}}}</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="timeline"><div class="wrap">
+  <h2>{{timeline.h2}}</h2>
+  <ol class="tl">
+    <li class="key"><span class="when">{{timeline.t1Time}}</span>{{timeline.t1}}{{{cite 1}}}</li>
+    <li><span class="when">{{timeline.t2Time}}</span>{{timeline.t2}}{{{cite 1 2}}}</li>
+    <li class="key"><span class="when">{{timeline.t3Time}}</span>{{timeline.t3}}{{{cite 2}}}</li>
+    <li><span class="when">{{timeline.t4Time}}</span>{{timeline.t4}}{{{cite 5 8 10 12}}}</li>
+    <li><span class="when">{{timeline.t5Time}}</span>{{timeline.t5}}{{{cite 3 13}}}</li>
+  </ol>
+</div></section>
+
+<section class="band" id="case"><div class="wrap">
+  <h2>{{case.h2}}</h2>
+  <p>{{case.p}}{{{cite 1 2}}}</p>
+  <table class="stack">
+    <thead><tr><th scope="col">{{case.thSuspect}}</th><th scope="col">{{case.thCourt}}</th><th scope="col">{{case.thCharges}}</th><th scope="col">{{case.thMax}}</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-l="{{case.thSuspect}}">{{case.s1Who}}</th><td data-l="{{case.thCourt}}">{{case.s1Court}}</td><td data-l="{{case.thCharges}}">{{case.s1Charges}}{{{cite 1}}}</td><td data-l="{{case.thMax}}">{{case.s1Max}}{{{cite 1}}}</td></tr>
+      <tr><th scope="row" data-l="{{case.thSuspect}}">{{case.s2Who}}</th><td data-l="{{case.thCourt}}">{{case.s2Court}}</td><td data-l="{{case.thCharges}}">{{case.s2Charges}}{{{cite 4}}}</td><td data-l="{{case.thMax}}">{{case.s2Max}}{{{cite 4}}}</td></tr>
+      <tr><th scope="row" data-l="{{case.thSuspect}}">{{case.s3Who}}</th><td data-l="{{case.thCourt}}">{{case.s3Court}}</td><td data-l="{{case.thCharges}}">{{case.s3Charges}}{{{cite 3}}}</td><td data-l="{{case.thMax}}">{{case.s3Max}}{{{cite 4}}}</td></tr>
+    </tbody>
+  </table>
+  <p class="small">{{case.note}}{{{cite 4}}}</p>
+</div></section>
+
+<section class="band alt" id="rallies"><div class="wrap">
+  <h2>{{rallies.h2}}</h2>
+  <div class="cols">
+    <div><h3>{{rallies.nyH}}</h3><p>{{rallies.ny}}{{{cite 8 9}}}</p></div>
+    <div><h3>{{rallies.sfH}}</h3><p>{{rallies.sf}}{{{cite 10 11}}}</p></div>
+    <div><h3>{{rallies.chiH}}</h3><p>{{rallies.chi}}{{{cite 12}}}</p></div>
+  </div>
+  <p class="small">{{rallies.upcoming}}</p>
+</div></section>
+
+<section class="band" id="help"><div class="wrap">
+  <h2>{{help.h2}}</h2>
+  <div class="help">
+    <div><h3>{{help.fundH}}</h3><p>{{help.fund}}{{{cite 13}}}</p><p><a href="{{{gofundmeUrl}}}" rel="noopener">{{help.fundLink}}</a></p></div>
+    <div><h3>{{help.reportH}}</h3><p>{{help.report}}</p><p><a href="https://stopaapihate.org" rel="noopener">stopaapihate.org</a></p></div>
+    <div><h3>{{help.videoH}}</h3><p>{{help.video}}</p></div>
+    <div><h3>{{help.nohateH}}</h3><p>{{help.nohate}}{{{cite 10}}}</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="language"><div class="wrap pitch">
+  <p class="tag">{{language.tag}}</p>
+  <h2>{{language.h2}}</h2>
+  <p>{{language.p}}{{{cite 6}}}</p>
+  <h3>{{language.addH}}</h3>
+  <ul>
+    <li>{{language.add1}}</li>
+    <li>{{language.add2}}</li>
+    <li>{{language.add3}}</li>
+  </ul>
+  <h3>{{language.orgsH}}</h3>
+  <ul>
+    <li>{{language.org1}}</li>
+    <li>{{language.org2}}</li>
+    <li>{{language.org3}}</li>
+    <li>{{language.org4}}</li>
+  </ul>
+  <p class="small">{{language.blessing}}</p>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+  <h2>{{sources.h2}}</h2>
+  <ol class="src">{{{sourceList}}}</ol>
+</div></section>
+</main>
+<footer><p>{{footer}}</p></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

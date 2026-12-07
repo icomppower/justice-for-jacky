@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Justice for Jacky — unofficial community information hub",
+    "description": "Unofficial community information hub about the killing of Brooklyn chef Jie Cai \"Jacky\" Liang: verified facts, case status, rallies held and safe ways to help."
+  },
+  "header": { "brand": "Justice for Jacky", "switcher": "Language" },
+  "review": {
+    "text": "This translation is a draft pending native-speaker review. If anything differs, the English page is the reference.",
+    "link": "Read in English"
+  },
+  "hero": {
+    "h1": "Jie Cai \"Jacky\" Liang, 42. He was going home from work.",
+    "sub": "A Cantonese-cuisine chef in Brooklyn, beaten on the D train and platform on Thanksgiving Eve. He died nine days later. This page gathers verified facts, the state of the case, and safe ways to help."
+  },
+  "notice": {
+    "label": "Internal draft.",
+    "text": "Unofficial and not affiliated with the Liang family, any organizer or any nonprofit. Facts from news reports, current to Dec 7, 2026. Not for distribution until reviewed with a partner organization."
+  },
+  "nav": {
+    "label": "Sections",
+    "who": "Who he was",
+    "timeline": "Timeline",
+    "case": "The case",
+    "rallies": "Rallies",
+    "help": "How to help",
+    "language": "Language access",
+    "sources": "Sources"
+  },
+  "cite": "Source",
+  "who": {
+    "h2": "A father who worked 11-hour days",
+    "p": "Jacky came to the US in 2022 and cooked Cantonese food in a Brooklyn restaurant. He did not speak English yet and was studying it. His wages supported his wife in New York and his 75-year-old mother and 11-year-old son in China.",
+    "donationH": "Organ donation",
+    "donationP": "His family chose to donate his organs so he could keep helping others.",
+    "familyH": "Family abroad",
+    "familyP": "Lawmakers have been working on emergency visas for his mother and son.",
+    "langH": "Language barrier",
+    "langP": "His family struggled to get timely information in a language they understood."
+  },
+  "timeline": {
+    "h2": "Timeline",
+    "t1Time": "Nov 25, ~9:20 pm",
+    "t1": "Riding a northbound D train home after an 11-hour shift, he is taunted (his hat knocked off), followed onto the Fort Hamilton Parkway platform and beaten.",
+    "t2Time": "Dec 2",
+    "t2": "The third suspect turns herself in. All three minors are in custody.",
+    "t3Time": "Dec 4, 12:29 pm",
+    "t3": "Jacky dies at Maimonides Medical Center.",
+    "t4Time": "Dec 5",
+    "t4": "The medical examiner rules the death a homicide. Marches and vigils in New York, San Francisco and Chicago.",
+    "t5Time": "Dec 6",
+    "t5": "The youngest suspect's charge is upgraded to murder in Family Court. The family's GoFundMe passes $4 million."
+  },
+  "case": {
+    "h2": "Where the case stands",
+    "p": "The DA says the teens were the aggressors and Jacky acted in self-defense. No hate-crime charge has been filed: the DA says there is not yet enough evidence of bias, but has not ruled it out.",
+    "thSuspect": "Suspect",
+    "thCourt": "Court",
+    "thCharges": "Charges",
+    "thMax": "Maximum",
+    "s1Who": "Boy, 17",
+    "s1Court": "Adult (Supreme Court)",
+    "s1Charges": "Indicted: 2nd-degree attempted murder. DA seeking 2nd-degree murder.",
+    "s1Max": "Up to life if convicted of murder (parole eligible)",
+    "s2Who": "Girl, 15",
+    "s2Court": "Family Court",
+    "s2Charges": "Assault, gang assault, false impersonation",
+    "s2Max": "First placement capped at 18 months",
+    "s3Who": "Boy, 12 at the time (now 13)",
+    "s3Court": "Family Court",
+    "s3Charges": "Murder (upgraded Dec 6)",
+    "s3Max": "First placement capped at 18 months, extendable",
+    "note": "Under New York's Raise the Age law, a defendant must generally be at least 13 at the time of the offense to be tried as an adult. Suspects' names have not been officially released; this page will not publish them."
+  },
+  "rallies": {
+    "h2": "Rallies held",
+    "nyH": "New York · Dec 5",
+    "ny": "Cadman Plaza, over the Brooklyn Bridge to City Hall Park. Organized by Council Member Susan Zhuang. NYPD estimate: about 10,000.",
+    "sfH": "San Francisco · Dec 5",
+    "sf": "Candlelight vigil, City Hall steps (Polk St side). Organized by community member Julia Quon. Speakers included Rep.-elect Scott Wiener.",
+    "chiH": "Chicago · Dec 5",
+    "chi": "Community gathering in Chinatown, including a cousin of Jacky.",
+    "upcoming": "Upcoming events: none listed yet. To be added only from organizers' own announcements."
+  },
+  "help": {
+    "h2": "How to help, safely",
+    "fundH": "Give only to the verified fund",
+    "fund": "The family's GoFundMe is organized by his cousin, Jiming \"Jimmy\" Wu. Check the organizer's name before giving; copycat fundraisers appear after every viral tragedy. This page does not collect money.",
+    "fundLink": "Search GoFundMe for the family's fund",
+    "reportH": "Report incidents",
+    "report": "In an emergency call 911. Anti-Asian hate incidents can be reported to Stop AAPI Hate in multiple languages.",
+    "videoH": "Don't spread the video or names",
+    "video": "Sharing the attack footage hurts the family. Naming minors can derail the case and target the wrong people.",
+    "nohateH": "No hate in his name",
+    "nohate": "Three people are accused. No community is. \"We Are One\" was on the banner at the San Francisco vigil."
+  },
+  "language": {
+    "tag": "Proposed focus, for partner discussion",
+    "h2": "No family should need English to find their loved one",
+    "p": "Jacky's family struggled to learn where he was and how he was doing, in a language they understood. That gap is concrete, fixable and shared by many immigrant families.",
+    "addH": "What this hub could add",
+    "add1": "A multilingual guide: what to do when a family member is a crime victim (hospital, police, DA, victim services).",
+    "add2": "A directory of interpreter and victim-advocate services by city.",
+    "add3": "Plain-language explainers of court steps, in Chinese and other languages.",
+    "orgsH": "Organizations to approach",
+    "org1": "Stop AAPI Hate (San Francisco): incident reporting.",
+    "org2": "Chinese for Affirmative Action (San Francisco): long-running language-rights work.",
+    "org3": "The Asian American Foundation: already supporting the family through its legal network.",
+    "org4": "Local vigil organizers, starting with San Francisco.",
+    "blessing": "Use of Jacky's name for any campaign should have the family's blessing, sought through their representatives."
+  },
+  "sources": {
+    "h2": "Sources",
+    "s1": "ABC7 NY: chef dies, DA to seek upgraded charges",
+    "s2": "ABC News: declared dead, DA statement",
+    "s3": "ABC30: youngest suspect to face murder charge",
+    "s4": "Nacionale: Family Court and the 18-month cap",
+    "s5": "Latin Times: homicide ruling, family, visas",
+    "s6": "Brooklyn Paper: organ donation, language access",
+    "s7": "SCMP: march, arrival in 2022, studying English",
+    "s8": "Brooklyn Eagle: Brooklyn Bridge march",
+    "s9": "Fox News: NYPD crowd estimate",
+    "s10": "SF Chronicle: San Francisco vigil",
+    "s11": "KRON4: San Francisco vigil organizer",
+    "s12": "ABC7 Chicago: Chinatown gathering",
+    "s13": "NY Post via Yahoo: GoFundMe tops $4M"
+  },
+  "footer": "Internal draft prepared for partner review. Corrections welcome before anything is published."
+}
